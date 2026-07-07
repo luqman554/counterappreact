@@ -1,0 +1,65 @@
+.counter-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(39, 58, 123, 0.15);
+  text-align: center;
+  width: min(90vw, 360px);
+}
+
+.counter-label {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #6b7a99;
+}
+
+.counter-value {
+  margin: 0;
+  font-size: 4rem;
+  color: #23324f;
+}
+
+.counter-description {
+  margin: 12px 0 24px;
+  color: #5f6f8f;
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.counter-buttons button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.counter-buttons button:hover {
+  transform: translateY(-1px);
+
+}
+
+.reset {
+
+    background-color: #ff4d4f;
+    color: #fff;
+    font-size: 9px;
+}
+.decrement{
+    background-color: #1890ff;
+   
+}
+
+.increment {
+    background-color: #52c41a;
+}
